@@ -29,7 +29,6 @@ license, and the full license texts are at the listed paths (relative to the ins
 같은 인터페이스의 다른 버전으로 이 폴더를 바꿔 끼워 쓸 수 있습니다. 원본 소스: https://github.com/moses-palmer/pystray
 
 웹 자동화(Playwright)는 설치 파일에 들어가지 않습니다 — 필요하면 설치 뒤 사용자가 `pip install playwright` 로 받습니다(Apache-2.0).
-화면 펫 창(Electron)도 설치 파일에 들어가지 않습니다 — 사용자가 `npm install` 로 받습니다(MIT, Chromium 고지는 Electron 배포본에 포함).
 무료 AI 고르기의 추천 모델(gemma4 계열)은 앱에 묶지 않습니다 — 사용자가 Ollama 로 직접 받습니다(Apache-2.0).
 Ollama 가 없는 PC 에서는 사용자가 「받기」를 누를 때 llama.cpp 의 llama-server(MIT, © The ggml authors, github.com/ggml-org/llama.cpp)와
 구글 공식 Gemma 4 QAT 모델 파일(Apache-2.0, huggingface.co/google)을 받아 이 PC 안에서만 돌립니다. llama.cpp 라이선스 전문은 licenses/llama.cpp-LICENSE.txt 에 있습니다(윈도우 배포 zip 에는 빠져 있어서).
@@ -44,12 +43,25 @@ Ollama 가 없는 PC 에서는 사용자가 「받기」를 누를 때 llama.cpp
 | Phaser | MIT | `tools\macro-hub\apps-lib\LICENSE-phaser.txt` |
 | sql.js | MIT | `tools\macro-hub\apps-lib\LICENSE-sqljs.txt` |
 
+## 메신저 · 작업대 라이브러리 (tools\dispatch-chat\vendor\)
+
+| 구성 요소 | 라이선스 | 전문 위치 |
+|---|---|---|
+| Monaco Editor 0.58 (© Microsoft) | MIT (포함된 서드파티 고지는 같은 폴더 `ThirdPartyNotices.txt`) | `tools\dispatch-chat\vendor\monaco\LICENSE` |
+| xterm.js · addon-fit | MIT | `tools\dispatch-chat\vendor\xterm\LICENSE-xterm.txt` · `LICENSE-addon-fit.txt` |
+| mermaid 12.4 | MIT | `tools\dispatch-chat\vendor\mermaid\LICENSE` |
+| marked 18.4 | MIT | `tools\dispatch-chat\vendor\marked\LICENSE` |
+
+언어 서버(pyright · intelephense 등) · Xdebug · debugpy · PHPStan 같은 개발 도구는 넣지 않았습니다 — 쓰는 사람이 따로 받으며 각자의 라이선스를 따릅니다.
+
 ## 그림 · 글꼴
 
 - 기본 펫 그림(인형 스킨): Stable Diffusion XL 1.0 + SDXL-Lightning 으로 생성(CreativeML OpenRAIL++-M) —
-  `tools\macro-hub\web\skins\plush\LICENSE.txt`.
-- 글꼴은 설치 파일에 들어가지 않습니다. 화면이 Google Fonts(Gowun Batang · Noto Sans KR · IBM Plex Sans KR ·
-  JetBrains Mono, 모두 SIL Open Font License 1.1)에서 불러오고, 연결이 없으면 Windows 기본 글꼴로 보입니다.
+  `tools\macro-hub\web\skins\plush\LICENSE.txt`. 만화 스킨도 같은 방식 — `tools\macro-hub\web\skins\toon\LICENSE.txt`.
+- 사무실 캐릭터 · 방 · 이모티콘 그림(`tools\dispatch-chat\emotes\`): Stable Diffusion XL 1.0 · SDXL-Lightning · Animagine XL 4.0 으로 생성(CreativeML OpenRAIL++-M).
+- 화면 제목·책등·주 단추 글꼴 **Sunflower Medium**(SIL Open Font License 1.1) — 한글 2,350자 부분 집합 `sunflower-medium-ks.woff2` 를
+  `tools\macro-hub\web\` · `tools\dispatch-chat\` · `tools\ai-share-agent\` · `dispatch-page\` 에 함께 넣어 인터넷 없이 씁니다.
+  라이선스 전문은 같은 폴더의 `sunflower-OFL.txt`. 본문은 Windows·맥 기본 고딕(맑은 고딕 · Apple SD 고딕 네오).
 
 ## 상표
 

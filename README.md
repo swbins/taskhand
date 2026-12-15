@@ -2,7 +2,7 @@
 
 A Windows tray app that runs repetitive office tasks on your own PC: scheduled jobs, monitors, backups and recorded UI automation, with optional AI help.
 
-![Taskhand demo: show a web task once, it runs on its own, then every day at 09:00](images/demo.gif)
+![Taskhand demo: it logs in and opens new orders by itself — because you showed it once — then every day at 09:00](images/demo.gif)
 
 **Get it:** download `TaskhandPortable-<version>.exe` from [Releases](https://github.com/swbins/taskhand/releases/latest) and double-click it — no install, no admin rights (Windows 10/11). It unpacks into a `Taskhand-휴대용` folder next to the exe and starts; double-click again later and it starts right away. To remove it, turn off "start with PC" if you enabled it, quit from the tray, then delete the folder.
 

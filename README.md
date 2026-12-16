@@ -14,7 +14,7 @@ A Windows tray app that runs repetitive office tasks on your own PC: scheduled j
 - **Hand off by mail** — send a request from your phone, the PC does it and replies
 - **The office** — hand work to Claude from the built-in messenger and watch the characters do it; they ask, you pick an answer (needs your own Claude subscription and an IMAP/SMTP mail account)
 - **To-dos, notes, kanban** — type "call back tomorrow 3pm" and the due date is set
-- **Workbench for developers** (off by default) — editor, terminal, git, PHP/Python tools
+- **Workbench for developers** (off by default) — editor, terminal, git, test runner, Python/PHP debugger, database and API tools
 - **Alerts** — Slack, Teams, Discord, Google Chat, webhooks
 
 Free, no usage limits, no account. No API key — AI is optional (a bundled local model, or a Claude Code / Codex / Gemini CLI subscription you already have). Runs locally; the hub listens on `127.0.0.1` only. The UI is in Korean.
@@ -54,7 +54,7 @@ Free, no usage limits, no account. No API key — AI is optional (a bundled loca
 - **메일 · 메신저로 일 맡기기** — 폰에서 메일로 부탁하면 PC 가 하고 답장, 내 자동화 원격 실행
 - **사무실** — 메신저로 맡긴 일을 캐릭터들이 책상에 앉아 하고, 막히면 물어봅니다. 골라만 주면 이어서 합니다(내 Claude 구독과 메일 계정이 있어야 합니다)
 - **할 일 · 노트 · 칸반** — 「거래처 회신 내일 3시」처럼 적으면 마감까지 잡힙니다
-- **작업대**(개발자용, 기본 꺼짐) — 편집기 · 터미널 · git · PHP/파이썬 도구
+- **작업대**(개발자용, 기본 꺼짐) — 편집기 · 터미널 · git · 시험 돌리기 · 파이썬/PHP 디버그 · DB · API
 - **알림 출구** — 슬랙 · Teams · 디스코드 · 구글 챗 · 웹훅
 - **나만의 앱** — 작은 업무 앱을 만들고 exe 로 내보내기
 - **꾸미기**(밝기 · 스킨), Claude Code 를 쓰면 **토큰 사용량** 탭

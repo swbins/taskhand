@@ -12,9 +12,9 @@ A Windows tray app that runs repetitive office tasks on your own PC: scheduled j
 - **Schedule from the list** — open any automation (recorded ones too) and pick a time and days, e.g. every day at 09:00
 - **Morning brief and weekly report** — tables without AI, optional AI polish
 - **Hand off by mail** — send a request from your phone, the PC does it and replies
-- **The office** — hand work to Claude from the built-in messenger and watch the characters do it; they ask, you pick an answer (needs your own Claude subscription and an IMAP/SMTP mail account)
+- **The office** — hand work to Claude from the built-in messenger and watch the characters do it; they ask, you pick an answer (needs your own Claude subscription; a mail account only if you also want to hand work over from your phone)
 - **To-dos, notes, kanban** — type "call back tomorrow 3pm" and the due date is set
-- **Workbench for developers** (off by default) — editor, terminal, git, test runner, Python/PHP debugger, database and API tools
+- **Workbench for developers** — editor, terminal, git, test runner, Python/PHP debugger, database and API tools; language support for PHP, JS/TS, Vue, Go, Rust, Java and C# (language servers are downloaded only when you ask)
 - **Alerts** — Slack, Teams, Discord, Google Chat, webhooks
 
 Free, no usage limits, no account. No API key — AI is optional (a bundled local model, or a Claude Code / Codex / Gemini CLI subscription you already have). Runs locally; the hub listens on `127.0.0.1` only. The UI is in Korean.
@@ -52,9 +52,9 @@ Free, no usage limits, no account. No API key — AI is optional (a bundled loca
 - **아침 브리핑 · 주간 업무 보고**(AI 없이 표로, AI 를 고르면 다듬기)
 - **말로 부탁하기 · 고쳐 달라기 · 도우미** — AI 를 고르면 켜짐(개수 제한 없음)
 - **메일 · 메신저로 일 맡기기** — 폰에서 메일로 부탁하면 PC 가 하고 답장, 내 자동화 원격 실행
-- **사무실** — 메신저로 맡긴 일을 캐릭터들이 책상에 앉아 하고, 막히면 물어봅니다. 골라만 주면 이어서 합니다(내 Claude 구독과 메일 계정이 있어야 합니다)
+- **사무실** — 메신저로 맡긴 일을 캐릭터들이 책상에 앉아 하고, 막히면 물어봅니다. 골라만 주면 이어서 합니다(내 Claude 구독이 있어야 합니다. 메일 계정은 폰에서도 맡기고 싶을 때만)
 - **할 일 · 노트 · 칸반** — 「거래처 회신 내일 3시」처럼 적으면 마감까지 잡힙니다
-- **작업대**(개발자용, 기본 꺼짐) — 편집기 · 터미널 · git · 시험 돌리기 · 파이썬/PHP 디버그 · DB · API
+- **작업대**(개발자용) — 편집기 · 터미널 · git · 시험 돌리기 · 파이썬/PHP 디버그 · DB · API. PHP · JS/TS · Vue · Go · Rust · Java · C# 을 알아봅니다(언어 도구는 쓰는 것만 따로 받습니다)
 - **알림 출구** — 슬랙 · Teams · 디스코드 · 구글 챗 · 웹훅
 - **나만의 앱** — 작은 업무 앱을 만들고 exe 로 내보내기
 - **꾸미기**(밝기 · 스킨), Claude Code 를 쓰면 **토큰 사용량** 탭
@@ -63,7 +63,7 @@ Free, no usage limits, no account. No API key — AI is optional (a bundled loca
 
 ## 전부 무료
 
-유료판도 개수 제한도 없습니다. 위 기능이 모두 들어 있고, 실행 횟수도 세지 않습니다. 돈이 드는 건 직접 고른 구독 AI 의 요금뿐입니다(사무실에 일 맡기기는 Claude 구독과 메일 계정이 필요합니다).
+유료판도 개수 제한도 없습니다. 위 기능이 모두 들어 있고, 실행 횟수도 세지 않습니다. 돈이 드는 건 직접 고른 구독 AI 의 요금뿐입니다(사무실에 일 맡기기는 Claude 구독이 필요합니다).
 
 ## AI 는 고를 수 있어요
 

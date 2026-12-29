@@ -51,6 +51,8 @@ Ollama 가 없는 PC 에서는 사용자가 「받기」를 누를 때 llama.cpp
 | xterm.js · addon-fit | MIT | `tools\dispatch-chat\vendor\xterm\LICENSE-xterm.txt` · `LICENSE-addon-fit.txt` |
 | mermaid 12.4 | MIT | `tools\dispatch-chat\vendor\mermaid\LICENSE` |
 | marked 18.4 | MIT | `tools\dispatch-chat\vendor\marked\LICENSE` |
+| React · React DOM · three.js · react-three-fiber 등(사무실 입체 화면) | MIT | `tools\dispatch-chat\vendor\office3d\LICENSE.txt` |
+| 사무실 재질 사진 · 화분 모델(Poly Haven) | CC0 1.0 | 위와 같은 파일 |
 
 언어 서버(pyright · intelephense 등) · Xdebug · debugpy · PHPStan 같은 개발 도구는 넣지 않았습니다 — 쓰는 사람이 따로 받으며 각자의 라이선스를 따릅니다.
 
